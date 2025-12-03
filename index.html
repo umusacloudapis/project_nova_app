@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Power App Viewer</title>
+    <style>
+      /* This CSS ensures the app takes up the full screen */
+      body,
+      html {
+        margin: 0;
+        padding: 0;
+        height: 100%;
+        overflow: hidden; /* Removes double scrollbars */
+      }
+
+      .app-container {
+        width: 100%;
+        height: 100%;
+      }
+
+      iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="app-container">
+      <iframe
+        width="100%"
+        height="100%"
+        src="https://apps.powerapps.com/play/e/default-ca9b7663-bfb2-4f37-86b2-65d2a7823e60/a/dc023c9c-cabb-42bb-b489-6d4c88057060?tenantId=ca9b7663-bfb2-4f37-86b2-65d2a7823e60&sourcetime=1718923035414"
+        frameborder="0"
+        allowfullscreen
+        allow="geolocation; microphone; camera"
+      >
+      </iframe>
+    </div>
+  </body>
+</html>
